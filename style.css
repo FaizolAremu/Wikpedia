@@ -1,0 +1,425 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+   font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+.wiki-container{
+    text-align: center;
+    margin-top: 50px;
+}
+
+.wikipedia button{
+    background-color:#FFE49C;
+    padding: 8px 12px;
+    border: none;
+    letter-spacing: 1px;
+}
+
+.language1{
+    background: none;
+    padding: 8px 15px;
+    border: none;
+    position: absolute;
+    top: 150px;
+    left: 500px;
+
+}
+
+
+.language1 a{
+    color: #3366CC;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.language1 a:hover{
+    text-decoration: underline;
+}
+
+.language1 p{
+    font-size: 13px;
+    color: #54595D;
+    margin-top: 5px;
+    font-weight: 400;
+}
+
+.language1:hover{
+    background-color:#EAECF0;
+}
+
+.language2{
+    background: none;
+    padding: 8px 15px;
+    border: none;
+    position: absolute;
+    top:  200px;
+    left: 450px;
+
+}
+
+.language2 a{
+    color: #3366CC;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.language2 a:hover{
+    text-decoration: underline;
+}
+
+.language2 p{
+    font-size: 13px;
+    color: #54595D;
+    margin-top: 5px;
+    font-weight: 400;
+}
+
+.language2:hover{
+    background-color:#EAECF0;
+}
+
+.language3{
+    background: none;
+    padding: 8px 15px;
+    border: none;
+    position: absolute;
+    top:  250px;
+    left: 450px;
+
+}
+
+.language3 a{
+    color: #3366CC;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.language3 a:hover{
+    text-decoration: underline;
+}
+
+.language3 p{
+    font-size: 13px;
+    color: #54595D;
+    margin-top: 5px;
+    font-weight: 400;
+}
+
+.language3:hover{
+    background-color:#EAECF0;
+}
+
+.language4{
+    background: none;
+    padding: 8px 15px;
+    border: none;
+    position: absolute;
+    top:  300px;
+    left: 450px;
+
+}
+
+.language4 a{
+    color: #3366CC;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.language4 a:hover{
+    text-decoration: underline;
+}
+
+.language4 p{
+    font-size: 13px;
+    color: #54595D;
+    margin-top: 5px;
+    font-weight: 400;
+}
+
+.language4:hover{
+    background-color:#EAECF0;
+}
+
+.language5{
+    background: none;
+    padding: 8px 15px;
+    border: none;
+    position: absolute;
+    top:  350px;
+    left: 500px;
+
+}
+
+.language5 a{
+    color: #3366CC;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.language5 a:hover{
+    text-decoration: underline;
+}
+
+.language5 p{
+    font-size: 13px;
+    color: #54595D;
+    margin-top: 5px;
+    font-weight: 400;
+}
+
+.language5:hover{
+    background-color:#EAECF0;
+}
+
+.language6{
+    background: none;
+    padding: 8px 15px;
+    border: none;
+    position: absolute;
+    top:  150px;
+    right: 500px;
+
+}
+
+.language6 a{
+    color: #3366CC;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.language6 a:hover{
+    text-decoration: underline;
+}
+
+.language6 p{
+    font-size: 13px;
+    color: #54595D;
+    margin-top: 5px;
+    font-weight: 400;
+}
+
+.language6:hover{
+    background-color:#EAECF0;
+}
+
+.language7{
+    background: none;
+    padding: 8px 15px;
+    border: none;
+    position: absolute;
+    top:  200px;
+    right: 450px;
+
+}
+
+.language7 a{
+    color: #3366CC;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.language7 a:hover{
+    text-decoration: underline;
+}
+
+.language7 p{
+    font-size: 13px;
+    color: #54595D;
+    margin-top: 5px;
+    font-weight: 400;
+}
+
+.language7:hover{
+    background-color:#EAECF0;
+}
+
+.language8{
+    background: none;
+    padding: 8px 15px;
+    border: none;
+    position: absolute;
+    top:  250px;
+    right: 450px;
+
+}
+
+.language8 a{
+    color: #3366CC;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.language8 a:hover{
+    text-decoration: underline;
+}
+
+.language8 p{
+    font-size: 13px;
+    color: #54595D;
+    margin-top: 5px;
+    font-weight: 400;
+}
+
+.language8:hover{
+    background-color:#EAECF0;
+}
+
+.language9{
+    background: none;
+    padding: 8px 15px;
+    border: none;
+    position: absolute;
+    top:  300px;
+    right: 450px;
+
+}
+
+.language9 a{
+    color: #3366CC;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.language9 a:hover{
+    text-decoration: underline;
+}
+
+.language9 p{
+    font-size: 13px;
+    color: #54595D;
+    margin-top: 5px;
+    font-weight: 400;
+}
+
+.language9:hover{
+    background-color:#EAECF0;
+}
+
+.language10{
+    background: none;
+    padding: 8px 15px;
+    border: none;
+    position: absolute;
+    top:  350px;
+    right: 500px;
+
+}
+
+.language10 a{
+    color: #3366CC;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.language10 a:hover{
+    text-decoration: underline;
+}
+
+.language10 p{
+    font-size: 13px;
+    color: #54595D;
+    margin-top: 5px;
+    font-weight: 400;
+}
+
+.language10:hover{
+    background-color:#EAECF0;
+}
+
+.suprise-btn{
+    padding: 10px 25px;
+    background-color: #FFE49C;
+}
+
+.suprise-btn p{
+    font-size: 15px;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 10px;
+}
+
+.suprise-btn span{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600px;
+}
+
+.suprise-btn:hover{
+    background-color: #EAECF0;
+    color: #3366CC;
+}
+
+.Explore{
+    margin-top: 20px;
+    
+}
+
+.Explore p{
+    font-size: 12px;
+    font-weight: 400px;
+}
+
+.input{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.input input{
+    width: 380px;
+    height: 45px;
+    padding: 5px 10px;
+}
+
+
+.input select{
+    position: absolute;
+    right: 600px;
+    top: 15px;
+    width: 40px;
+}
+
+.input button{
+    width: 50px;
+    height: 45px;
+    background-color: #3366CC;
+}
+
+.input button i{
+    color: #fff;
+}
+
+.read-wikipedia{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.read-wikipedia button{
+    width: 300px;
+    height: 40px;
+    font-size: 15px;
+    font-weight: 700;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #3366CC;
+}
+
+
+
